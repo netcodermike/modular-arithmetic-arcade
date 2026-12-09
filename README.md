@@ -23,3 +23,5 @@ The least residue lies between zero and m−1. An inverse exists when the gcd of
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+In clock puzzles, the start residue is lavender. **Show solution** explains the calculation and highlights the answer in mint when a solution exists.
